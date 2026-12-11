@@ -1,7 +1,7 @@
 
 # Notebooks
 
-These notebooks contain the code for the paper *A Road Network Resilience Optimization Approach to Improve Healthcare Accessibility* by Van Veggel, Aardal, Den Hertog and Gromicho (Health Care Management Science). The case study is Timor-Leste.
+These notebooks contain the code for the paper *A Road Network Resilience Optimization Approach to Improve Healthcare Accessibility* by Van Veggel, Aardal, Den Hertog and Gromicho (Accepted for publication in Health Care Management Science). The case study is Timor-Leste.
 
 ## Order of running
 
