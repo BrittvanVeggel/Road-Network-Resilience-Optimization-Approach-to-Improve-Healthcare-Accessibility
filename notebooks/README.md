@@ -34,10 +34,10 @@ The notebooks build on each other. Run them in this order:
 The data is not included in this repository. The notebooks use:
 
 - road network data (OpenStreetMap / World Bank road edges)
-- fluvial and pluvial flood maps for Timor-Leste
-- the 2015 Timor-Leste census household locations
-- healthcare facility locations
-- administrative boundaries (OCHA)
+- fluvial and pluvial flood maps for Timor-Leste (provided by FATHOM - global food mapping & water risk intelligence)
+- the 2015 Timor-Leste census household locations 
+- healthcare facility locations (WHO)
+- administrative boundaries (GADM)
 
 File paths in the notebooks are relative to the authors' folder structure. Adjust them to where you store the data.
 
