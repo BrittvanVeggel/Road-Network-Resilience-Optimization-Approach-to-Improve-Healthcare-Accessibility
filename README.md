@@ -22,7 +22,7 @@ conda activate FARNU
 The MIO experiments require **Gurobi** with a valid license (free for academic use). The paper used Gurobi 10.0.1.
 
 ## Workflow
-
+ 
 1. `notebooks/Floodrisk analysis.ipynb`: determine which road segments are at risk of flooding and compute upgrade costs.
 2. `notebooks/All-season accesibility analysis.ipynb`: compute which households can reach a healthcare facility within 5 km, with and without flood risk.
 3. `notebooks/Dynamic Greedy Paths Clustered .ipynb`: generate candidate paths and select road upgrades with the greedy heuristic.
